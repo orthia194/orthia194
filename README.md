@@ -15,24 +15,19 @@
 
 | 구분 | 저장소 / 허깅페이스 | 핵심 내용 및 성과 |
 | :--- | :--- | :--- |
-| **🧪 심화 사이드 프로젝트** | [orthia194/sideproject](https://github.com) | • **7B → 5.15B 경량화:** 원본 대비 84.5% 성능 유지, Ko-Judge 82.5% 달성<br>• **GRPO & Speculative Decoding:** 추론 속도 향상 및 판단·계산 특화 모델 구현 |
-| **📚 학습·실험 아카이브** | [orthia194/aiffel-study](https://github.com) | • 265+ 커밋 규모의 PyTorch, 데이터 파이프라인, vLLM, LLMOps 실무 정리 노트 |
-| **🤗 Hugging Face Hub** | [huggingface.co/orthia](https://huggingface.co) | • 직접 튜닝·양자화한 경량 모델 **20종** 및 한국어 합성 데이터셋 **6종** 공개 배포 |
+| **🧪 심화 사이드 프로젝트** | `orthia194/sideproject` | • **7B → 5.15B 경량화:** 원본 대비 84.5% 성능 유지, Ko-Judge 82.5% 달성<br>• **GRPO & Speculative Decoding:** 추론 속도 향상 및 판단·계산 특화 모델 구현 |
+| **📚 학습·실험 아카이브** | `orthia194/aiffel-study` | • 265+ 커밋 규모의 PyTorch, 데이터 파이프라인, vLLM, LLMOps 실무 정리 노트 |
+| **🤗 Hugging Face Hub** | `huggingface.co/orthia` | • 직접 튜닝·양자화한 경량 모델 **20종** 및 한국어 합성 데이터셋 **6종** 공개 배포 |
+
+> 💡 각 저장소는 아래 **Pinned(고정된 저장소)** 카드를 클릭하시면 바로 이동하실 수 있습니다.
 
 ---
 
 ### 🛠️ Tech Stack
-![Python](https://shields.io)
-![PyTorch](https://shields.io)
-![HuggingFace](https://shields.io)
-![vLLM](https://shields.io)
-![LangChain](https://shields.io)
-![Docker](https://shields.io)
 
----
+| 분야 | 사용 기술 및 프레임워크 |
+| :--- | :--- |
+| **Language & Core** | `Python` `PyTorch` `Hugging Face Transformers` `PEFT` `TRL` |
+| **Optimization & Serving** | `AWQ` `vLLM` `Speculative Decoding` `Knowledge Distillation` `Structural Pruning` |
+| **RAG & LLMOps** | `LangChain` `Docker` `FastAPI` `Streamlit` `Google Colab (A100)` `RunPod` |
 
-### 📊 GitHub Stats
-<p align="left">
-  <img src="https://vercel.app" height="150" />
-  <img src="https://vercel.app" height="150" />
-</p>
